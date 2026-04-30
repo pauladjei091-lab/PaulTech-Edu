@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="PaulTech Edu - Master science with personalized tutoring. Expert-led courses in Biology, Chemistry, Physics with virtual labs and 24/7 support.">
-    <title>PaulTech Edu - Ignite Your Scientific Potential</title>
+    <meta name="description" content="Dee's Design Wear And More - Where Fashion Meets Elegance. Discover trendy clothing, accessories, and exclusive designer collections.">
+    <title>Dee's Design Wear And More | Where Fashion Means Everything</title>
     <link rel="icon" type="image/png" href="favicon.png">
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
@@ -18,20 +18,28 @@
         <div class="container">
             <div class="nav-wrapper">
                 <div class="logo">
-                    <img src="favicon.png" alt="PaulTech Edu Logo" class="logo-icon">
-                    <span class="logo-text">PaulTech Edu</span>
+                    <span class="logo-text">Dee's Design Wear <em>And More</em></span>
                 </div>
                 <ul class="nav-menu" id="navMenu">
                     <li><a href="#home" class="nav-link active">Home</a></li>
-                    <li><a href="#courses" class="nav-link">Courses</a></li>
-                    <li><a href="#features" class="nav-link">Features</a></li>
-                    <li><a href="#tutors" class="nav-link">Tutors</a></li>
-                    <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                    <li><a href="#collections" class="nav-link">Collections</a></li>
+                    <li><a href="#new-arrivals" class="nav-link">New Arrivals</a></li>
+                    <li><a href="#featured" class="nav-link">Featured</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
                     <li><a href="#contact" class="nav-link">Contact</a></li>
                 </ul>
-                <div class="nav-buttons">
-                    <button class="btn btn-outline" id="loginBtn">Log In</button>
-                    <button class="btn btn-primary" id="signupBtn">Sign Up Free</button>
+                <div class="nav-icons">
+                    <button class="icon-btn" id="searchBtn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <button class="icon-btn" id="wishlistBtn">
+                        <i class="fas fa-heart"></i>
+                        <span class="badge">0</span>
+                    </button>
+                    <button class="icon-btn cart-btn" id="cartBtn">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="badge">0</span>
+                    </button>
                 </div>
                 <div class="hamburger" id="hamburger">
                     <span class="bar"></span>
@@ -44,23 +52,624 @@
 
     <!-- Hero Section -->
     <section class="hero" id="home">
+        <div class="hero-overlay"></div>
         <div class="container">
             <div class="hero-content">
                 <div class="hero-text">
-                    <div class="badge">
-                        <i class="fas fa-star"></i>
-                        <span>Trusted by 10,000+ Students Worldwide</span>
-                    </div>
+                    <span class="hero-badge">New Season Collection</span>
                     <h1 class="hero-title">
-                        Master Science with <span class="gradient-text">Personalized Tutoring</span>
+                        Where <span class="highlight">Fashion</span> Means <span class="highlight">Everything</span>
                     </h1>
                     <p class="hero-subtitle">
-                        Unlock your potential with expert-led courses in Biology, Chemistry, Physics, and more. 
-                        Learn at your own pace with interactive lessons, virtual labs, and 24/7 support from PaulTech Edu.
+                        Discover exclusive designer wear, trendy outfits, and timeless accessories. 
+                        At Dee's Design Wear And More, we believe style is a way to say who you are without having to speak.
                     </p>
                     <div class="hero-buttons">
-                        <button class="btn btn-primary btn-lg" id="getStartedBtn">
-                            <i class="fas fa-rocket"></i>
-                            Get Started Free
+                        <a href="#collections" class="btn btn-primary btn-lg">
+                            <i class="fas fa-shopping-bag"></i>
+                            Shop Now
+                        </a>
+                        <a href="#new-arrivals" class="btn btn-outline btn-lg">
+                            <i class="fas fa-eye"></i>
+                            View New Arrivals
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number">50K+</span>
+                            <span class="stat-label">Happy Customers</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">1000+</span>
+                            <span class="stat-label">Unique Designs</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Designer Brands</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Collections Section -->
+    <section class="collections" id="collections">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Shop by Category</span>
+                <h2 class="section-title">Our Collections</h2>
+                <p class="section-description">Explore our curated collections designed for every occasion and style</p>
+            </div>
+            <div class="collection-grid">
+                <div class="collection-card" data-category="women">
+                    <div class="collection-image">
+                        <div class="placeholder-img">
+                            <i class="fas fa-female"></i>
+                        </div>
+                    </div>
+                    <div class="collection-content">
+                        <h3>Women's Fashion</h3>
+                        <p>Elegant dresses, tops, and accessories</p>
+                        <a href="#" class="collection-link">
+                            Shop Now <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="collection-card" data-category="men">
+                    <div class="collection-image">
+                        <div class="placeholder-img">
+                            <i class="fas fa-male"></i>
+                        </div>
+                    </div>
+                    <div class="collection-content">
+                        <h3>Men's Fashion</h3>
+                        <p>Sharp suits, casual wear, and more</p>
+                        <a href="#" class="collection-link">
+                            Shop Now <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="collection-card" data-category="accessories">
+                    <div class="collection-image">
+                        <div class="placeholder-img">
+                            <i class="fas fa-gem"></i>
+                        </div>
+                    </div>
+                    <div class="collection-content">
+                        <h3>Accessories</h3>
+                        <p>Bags, jewelry, watches, and belts</p>
+                        <a href="#" class="collection-link">
+                            Shop Now <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="collection-card" data-category="shoes">
+                    <div class="collection-image">
+                        <div class="placeholder-img">
+                            <i class="fas fa-shoe-prints"></i>
+                        </div>
+                    </div>
+                    <div class="collection-content">
+                        <h3>Footwear</h3>
+                        <p>Heels, sneakers, boots, and sandals</p>
+                        <a href="#" class="collection-link">
+                            Shop Now <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Arrivals Section -->
+    <section class="new-arrivals" id="new-arrivals">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Fresh Styles</span>
+                <h2 class="section-title">New Arrivals</h2>
+                <p class="section-description">Be the first to shop the latest trends</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card" data-id="1">
+                    <div class="product-badge">New</div>
+                    <button class="wishlist-btn" data-product="1">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <div class="product-image">
+                        <div class="placeholder-img large">
+                            <i class="fas fa-tshirt"></i>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Women</span>
+                        <h3 class="product-title">Floral Summer Dress</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.5)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$89.99</span>
+                        </div>
+                        <button class="btn btn-primary btn-block add-to-cart" data-product="1">
+                            <i class="fas fa-shopping-bag"></i> Add to Cart
                         </button>
-                        <button class="btn btn-outline btn-lg" id="watchDemo">
+                    </div>
+                </div>
+                <div class="product-card" data-id="2">
+                    <div class="product-badge hot">Hot</div>
+                    <button class="wishlist-btn" data-product="2">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <div class="product-image">
+                        <div class="placeholder-img large">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Men</span>
+                        <h3 class="product-title">Classic Blazer</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(5.0)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$149.99</span>
+                        </div>
+                        <button class="btn btn-primary btn-block add-to-cart" data-product="2">
+                            <i class="fas fa-shopping-bag"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card" data-id="3">
+                    <div class="product-badge">New</div>
+                    <button class="wishlist-btn" data-product="3">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <div class="product-image">
+                        <div class="placeholder-img large">
+                            <i class="fas fa-handbag"></i>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Accessories</span>
+                        <h3 class="product-title">Designer Handbag</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>(4.0)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$199.99</span>
+                        </div>
+                        <button class="btn btn-primary btn-block add-to-cart" data-product="3">
+                            <i class="fas fa-shopping-bag"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card" data-id="4">
+                    <button class="wishlist-btn" data-product="4">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <div class="product-image">
+                        <div class="placeholder-img large">
+                            <i class="fas fa-shoe-prints"></i>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Footwear</span>
+                        <h3 class="product-title">Elegant Heels</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.5)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$129.99</span>
+                        </div>
+                        <button class="btn btn-primary btn-block add-to-cart" data-product="4">
+                            <i class="fas fa-shopping-bag"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center">
+                <a href="#" class="btn btn-outline btn-lg">View All New Arrivals</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="featured" id="featured">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Handpicked For You</span>
+                <h2 class="section-title">Featured Products</h2>
+                <p class="section-description">Our most loved pieces selected just for you</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card featured" data-id="5">
+                    <div class="product-badge featured-badge">Featured</div>
+                    <button class="wishlist-btn" data-product="5">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <div class="product-image">
+                        <div class="placeholder-img large">
+                            <i class="fas fa-gem"></i>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Accessories</span>
+                        <h3 class="product-title">Diamond Necklace</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(5.0)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$299.99</span>
+                            <span class="original-price">$399.99</span>
+                        </div>
+                        <button class="btn btn-primary btn-block add-to-cart" data-product="5">
+                            <i class="fas fa-shopping-bag"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card featured" data-id="6">
+                    <div class="product-badge featured-badge">Featured</div>
+                    <button class="wishlist-btn" data-product="6">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <div class="product-image">
+                        <div class="placeholder-img large">
+                            <i class="fas fa-watch"></i>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Accessories</span>
+                        <h3 class="product-title">Luxury Watch</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.5)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$449.99</span>
+                            <span class="original-price">$549.99</span>
+                        </div>
+                        <button class="btn btn-primary btn-block add-to-cart" data-product="6">
+                            <i class="fas fa-shopping-bag"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card featured" data-id="7">
+                    <div class="product-badge featured-badge">Featured</div>
+                    <button class="wishlist-btn" data-product="7">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <div class="product-image">
+                        <div class="placeholder-img large">
+                            <i class="fas fa-tshirt"></i>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Women</span>
+                        <h3 class="product-title">Evening Gown</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(5.0)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$259.99</span>
+                            <span class="original-price">$329.99</span>
+                        </div>
+                        <button class="btn btn-primary btn-block add-to-cart" data-product="7">
+                            <i class="fas fa-shopping-bag"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="product-card featured" data-id="8">
+                    <div class="product-badge featured-badge">Featured</div>
+                    <button class="wishlist-btn" data-product="8">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <div class="product-image">
+                        <div class="placeholder-img large">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Men</span>
+                        <h3 class="product-title">Premium Suit Set</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.5)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$399.99</span>
+                            <span class="original-price">$499.99</span>
+                        </div>
+                        <button class="btn btn-primary btn-block add-to-cart" data-product="8">
+                            <i class="fas fa-shopping-bag"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <span class="section-subtitle">Our Story</span>
+                    <h2 class="section-title">About Dee's Design Wear And More</h2>
+                    <p class="about-description">
+                        Founded with a passion for fashion and a commitment to quality, Dee's Design Wear And More 
+                        has become a destination for those who understand that fashion is more than just clothing—
+                        it's a form of self-expression, confidence, and artistry.
+                    </p>
+                    <p class="about-description">
+                        We curate the finest collections from renowned designers and emerging talents, 
+                        ensuring every piece tells a story and makes a statement. Our mission is to empower 
+                        individuals to embrace their unique style while providing exceptional quality and service.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-truck"></i>
+                            <div>
+                                <h4>Free Shipping</h4>
+                                <p>On orders over $100</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-undo"></i>
+                            <div>
+                                <h4>Easy Returns</h4>
+                                <p>30-day return policy</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-lock"></i>
+                            <div>
+                                <h4>Secure Payment</h4>
+                                <p>100% secure transactions</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-headset"></i>
+                            <div>
+                                <h4>24/7 Support</h4>
+                                <p>Dedicated customer care</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="placeholder-img about-placeholder">
+                        <i class="fas fa-store"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h2>Join Our Fashion Community</h2>
+                    <p>Subscribe to get exclusive offers, early access to new arrivals, and style inspiration delivered to your inbox.</p>
+                </div>
+                <form class="newsletter-form" id="newsletterForm">
+                    <div class="form-group">
+                        <input type="email" placeholder="Enter your email address" required>
+                        <button type="submit" class="btn btn-primary">
+                            Subscribe <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Get In Touch</span>
+                <h2 class="section-title">Contact Us</h2>
+                <p class="section-description">We'd love to hear from you</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Visit Us</h4>
+                            <p>123 Fashion Avenue, Style District<br>New York, NY 10001</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>+1 (555) 123-4567<br>Mon-Fri: 9AM - 8PM</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p>hello@deesdesignwear.com<br>support@deesdesignwear.com</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="john@example.com" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" placeholder="How can we help?" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="5" placeholder="Tell us more about your inquiry..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-lg btn-block">
+                        Send Message <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Dee's Design Wear <em>And More</em></h3>
+                    <p>Where fashion means everything. Discover your unique style with our curated collections of designer wear and accessories.</p>
+                    <div class="payment-methods">
+                        <i class="fab fa-cc-visa"></i>
+                        <i class="fab fa-cc-mastercard"></i>
+                        <i class="fab fa-cc-paypal"></i>
+                        <i class="fab fa-cc-amex"></i>
+                        <i class="fab fa-cc-apple-pay"></i>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#collections">Collections</a></li>
+                        <li><a href="#new-arrivals">New Arrivals</a></li>
+                        <li><a href="#featured">Featured</a></li>
+                        <li><a href="#about">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Dee's Design Wear And More. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-overlay" id="cartOverlay"></div>
+        <div class="cart-content">
+            <div class="cart-header">
+                <h3>Shopping Cart</h3>
+                <button class="close-cart" id="closeCart">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <div class="empty-cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <p>Your cart is empty</p>
+                </div>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cartTotal">$0.00</span>
+                </div>
+                <button class="btn btn-primary btn-block">Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Search Modal -->
+    <div class="search-modal" id="searchModal">
+        <div class="search-overlay" id="searchOverlay"></div>
+        <div class="search-content">
+            <button class="close-search" id="closeSearch">
+                <i class="fas fa-times"></i>
+            </button>
+            <form class="search-form">
+                <input type="text" placeholder="Search for products..." autofocus>
+                <button type="submit">
+                    <i class="fas fa-search"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
